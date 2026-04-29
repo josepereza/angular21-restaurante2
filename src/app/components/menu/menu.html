@@ -1,0 +1,21 @@
+<section id="menu" class="section-padding">
+  <div class="container">
+    <h2 class="section-title text-center" animateOnScroll>Nuestro Menú</h2>
+    <p class="section-subtitle text-center mb-5" animateOnScroll>Descubre nuestras especialidades preparadas con pasión</p>
+    <div class="row">
+      @for (item of menuItems; track item.name) {
+        <div class="col-md-6 col-lg-4 mb-4">
+          <div class="card menu-card" animateOnScroll>
+            <img [src]="item.image" class="card-img-top" [alt]="item.name">
+            <div class="card-body">
+              <span class="badge bg-accent">{{ item.category }}</span>
+              <h5 class="card-title mt-2">{{ item.name }}</h5>
+              <p class="card-text">{{ item.description }}</p>
+              <p class="price">{{ item.price }}</p>
+            </div>
+          </div>
+        </div>
+      }
+    </div>
+  </div>
+</section>
